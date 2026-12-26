@@ -1,0 +1,17 @@
+.DS_Store
+build*/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.py[cod]
+tools/**/build/
+tools/model_building/inspect_desc_extended
+
+# Local build/signing artifacts and firmware cache
+*.app/
+*.ipa
+*.mobileprovision
+*.p12
+*.keychain
+resources/kernelcache.*
